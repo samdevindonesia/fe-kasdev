@@ -1,0 +1,380 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>AdminLTE 3 | Stock In Index</title>
+    <!-- Tell the browser to be responsive to screen width -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="plugins/fontawesome-free/css/all.min.css" />
+    <!-- Ionicons -->
+    <link
+      rel="stylesheet"
+      href="https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css"
+    />
+
+    <link rel="stylesheet" href="dist/css/adminlte.min.css" />
+
+    <!-- Daterange picker -->
+    <!-- <link rel="stylesheet" href="plugins/daterangepicker/daterangepicker.css" /> -->
+    <!-- summernote -->
+    <!-- <link rel="stylesheet" href="plugins/summernote/summernote-bs4.css" /> -->
+    <!-- Google Font: Source Sans Pro -->
+    <link
+      href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="hold-transition sidebar-mini layout-fixed">
+    <div class="wrapper">
+      <!-- Navbar -->
+      <nav class="main-header navbar navbar-expand navbar-white navbar-light">
+        <!-- Left navbar links -->
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link" data-widget="pushmenu" href="#" role="button"
+              ><i class="fas fa-bars"></i
+            ></a>
+          </li>
+        </ul>
+      </nav>
+      <!-- /.navbar -->
+
+      <!-- Main Sidebar Container -->
+      <aside class="main-sidebar sidebar-dark-primary elevation-4">
+        <!-- Brand Logo -->
+        <a href="index3.html" class="brand-link">
+          <img
+            src="dist/img/AdminLTELogo.png"
+            alt="AdminLTE Logo"
+            class="brand-image img-circle elevation-3"
+            style="opacity: 0.8"
+          />
+          <span class="brand-text font-weight-light">AdminLTE 3</span>
+        </a>
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+          <!-- Sidebar user panel (optional) -->
+          <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+            <div class="image">
+              <img
+                src="dist/img/user2-160x160.jpg"
+                class="img-circle elevation-2"
+                alt="User Image"
+              />
+            </div>
+            <div class="info">
+              <a href="#" class="d-block">Alexander Pierce</a>
+            </div>
+          </div>
+
+          <!-- Sidebar Menu -->
+          <nav class="mt-2">
+            <ul
+              class="nav nav-pills nav-sidebar flex-column"
+              data-widget="treeview"
+              role="menu"
+              data-accordion="false"
+            >
+              <!-- Add icons to the links using the .nav-icon class
+               with font-awesome or any other icon font library -->
+              <li class="nav-item has-treeview">
+                <a href="dashboard.html" class="nav-link">
+                  <i class="nav-icon fas fa-tachometer-alt"></i>
+                  <p>
+                    Dashboard
+                    <i class="right"></i>
+                  </p>
+                </a>
+              </li>
+              <li class="nav-header">MASTER DATA</li>
+              <li class="nav-item">
+                <a href="category-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-list"></i>
+                  <p>Kategori</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="satuan-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-layer-group"></i>
+                  <p>Satuan / Units</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="products-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-box-open"></i>
+                  <p>Products</p>
+                </a>
+              </li>
+              <li class="nav-header">MANAJEMENT STOCK</li>
+              <li class="nav-item">
+                <a href="stock-masuk-index.html" class="nav-link active">
+                  <i class="nav-icon fas fa-inbox"></i>
+                  <p>Stock Masuk</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="penyesuaian-stock-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-check"></i>
+                  <p>Penyesuaian Stock</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="riwayat-mutasi-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-book"></i>
+                  <p>Riwayat Mutasi</p>
+                </a>
+              </li>
+              <li class="nav-header">TRANSACTIONS</li>
+              <li class="nav-item">
+                <a href="transaction-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-credit-card"></i>
+                  <p>TRANSAKSI</p>
+                </a>
+              </li>
+              <li class="nav-header">LAPORAN</li>
+              <li class="nav-item">
+                <a href="laporan-penjualan-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-receipt"></i>
+                  <p>Laporan Penjualan</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="laporan-product-terlaris-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-receipt"></i>
+                  <p>Laporan Product Terlaris</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="laporan-stock-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-receipt"></i>
+                  <p>Laporan Stock</p>
+                </a>
+              </li>
+              <li class="nav-header">PENGGUNA</li>
+              <li class="nav-item">
+                <a href="pengguna-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-users"></i>
+                  <p>Users</p>
+                </a>
+              </li>
+              <li class="nav-header">PENGATURAN</li>
+              <li class="nav-item">
+                <a href="profil-toko-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-store"></i>
+                  <p>Profil Toko</p>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a href="pengaturan-sistem-index.html" class="nav-link">
+                  <i class="nav-icon fas fa-toolbox"></i>
+                  <p>Pengaturan Sistem</p>
+                </a>
+              </li>
+            </ul>
+          </nav>
+          <!-- /.sidebar-menu -->
+        </div>
+        <!-- /.sidebar -->
+      </aside>
+
+      <!-- Content Wrapper. Contains page content -->
+      <div class="content-wrapper">
+        <!-- Content Header (Page header) -->
+        <div class="content-header">
+          <div class="container-fluid">
+            <div class="row mb-2">
+              <div class="col-sm-6">
+                <h1 class="m-0 text-dark">Stock In</h1>
+              </div>
+              <!-- /.col -->
+              <div class="col-sm-6">
+                <ol class="breadcrumb float-sm-right">
+                  <li class="breadcrumb-item"><a href="#">Home</a></li>
+                  <li class="breadcrumb-item active">Stock In</li>
+                </ol>
+              </div>
+              <!-- /.col -->
+            </div>
+            <!-- /.row -->
+          </div>
+          <!-- /.container-fluid -->
+        </div>
+        <!-- /.content-header -->
+
+        <!-- Main content -->
+        <section class="content">
+          <div class="container-fluid">
+            <div class="card">
+              <div class="card-header">
+                <div class="card-title">Stock In</div>
+                <a
+                  href="stock-masuk-index.html"
+                  class="btn btn-warning btn-md float-right"
+                  ><li class="fa fa-backspace"></li>
+                  Kembali</a
+                >
+              </div>
+              <div class="card-body">
+                <div class="row">
+                  <div class="col-3">
+                    <div class="card card-primary">
+                      <div class="card-header">
+                        <div class="card-title">
+                          Transaction
+                        </div>
+                      </div>
+                      <div class="card-body">
+                        <table class="table">
+                          <tr>
+                            <td>Tanggal</td>
+                            <td>18 Agustus 2029</td>
+                          </tr>
+                          <tr>
+                            <td>User</td>
+                            <td>Maman Suparman</td>
+                          </tr>
+                        </table>
+                      </div>
+                    </div>
+                    <div class="card card-primary">
+                      <div class="card-header">
+                        <div class="card-title">
+                          Supplier
+                        </div>
+                      </div>
+                      <div class="card-body">
+                        <div class="form-group">
+                          <label for="">Supplier</label>
+                          <select name="" class="form-control" id=""></select>
+                        </div>
+                        <div class="form-group">
+                          <label for="">Phone Number</label>
+                          <input type="text" name="" class="form-control" disabled id="">
+                        </div>
+                        <div class="form-group">
+                          <label for="">Alamat</label>
+                          <input type="text" name="" class="form-control" disabled id="">
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-9">
+                    <div class="card card-primary">
+                      <div class="card-header">
+                        <h3>GRAND TOTAL : Rp. 28.000</h3>
+                      </div>
+                      <div class="card-body">
+                        <table class="table table-hover">
+                          <thead>
+                            <tr>
+                              <th>No</th>
+                              <th>Kode Barang</th>
+                              <th>Nama Barang</th>
+                              <th>Harga</th>
+                              <th>QTY</th>
+                              <th>Subtotal</th>
+                              <th>Aksi</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr id="tr-input">
+                              <td>#</td>
+                              <td colspan="2">
+                                <input type="text" name="" class="form-control" id="">
+                              </td>
+                              <td>
+                                <input type="text" name="" disabled class="form-control" id="">
+                              </td>
+                              <td>
+                                <input type="text" name="" disabled class="form-control" id="">
+                              </td>
+                              <td>
+                                <input type="text" name="" disabled class="form-control" id="">
+                              </td>
+                              <td>
+                                <button class="btn btn-primary btn-sm"><li class="fa fa-plus"></li></button>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>1</td>
+                              <td>1001010</td>
+                              <td>Sabun Cuci</td>
+                              <td>Rp. 15.000</td>
+                              <td>
+                                <input type="number" name="" class="form-control" id="">
+                              </td>
+                              <td>Rp. 15.000</td>
+                              <td>
+                                <button class="btn btn-danger btn-sm"><li class="fa fa-trash"></li></button>
+                              </td>
+                            </tr>
+                            <tr>
+                              <td>2</td>
+                              <td>100101110</td>
+                              <td>Rinso</td>
+                              <td>Rp. 3.000</td>
+                              <td>
+                                <input type="number" name="" class="form-control" id="">
+                              </td>
+                              <td>Rp. 3.000</td>
+                              <td>
+                                <button class="btn btn-danger btn-sm"><li class="fa fa-trash"></li></button>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                        <div class="row">
+                          <div class="col-md-6">
+                            <div class="form-group">
+                              <label for="">Catatan</label>
+                              <textarea name="" class="form-control" id=""></textarea>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-md-12">
+                          <div class="d-flex justify-content-end gap-3">
+                            <button class="btn btn-danger btn-md"><li class="fa fa-trash"></li>Batal</button> &nbsp;
+                            <button class="btn btn-primary btn-md"><li class="fa fa-trash"></li>Simpan</button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- /.container-fluid -->
+        </section>
+        <!-- /.content -->
+      </div>
+      <!-- /.content-wrapper -->
+      <footer class="main-footer">
+        Template
+        <strong
+          >Copyright &copy; 2014-2019
+          <a href="http://adminlte.io">AdminLTE.io</a>.</strong
+        >
+        All rights reserved. System By <a href="https://samdev.id">SamDev</a>
+        <div class="float-right d-none d-sm-inline-block">
+          <b>Version</b> 3.0.4
+        </div>
+      </footer>
+
+      <!-- Control Sidebar -->
+      <aside class="control-sidebar control-sidebar-dark">
+        <!-- Control sidebar content goes here -->
+      </aside>
+      <!-- /.control-sidebar -->
+    </div>
+    <!-- ./wrapper -->
+
+    <!-- jQuery -->
+    <script src="plugins/jquery/jquery.min.js"></script>
+    <script src="dist/js/adminlte.js"></script>
+    <script src="plugins/bs-custom-file-input/bs-custom-file-input.min.js"></script>
+  </body>
+</html>
